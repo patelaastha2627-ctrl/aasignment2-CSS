@@ -1,0 +1,119 @@
+body{
+    font-family:"times new roman",times,serif;
+    background-color:lightblue;
+    margin:auto;
+    padding:25px;
+}
+
+header{
+    text-align:center;
+    background-color:pink;
+    margin:auto;
+    padding: 20px;
+
+    
+}
+
+nav{
+    background-color:lightgreen;
+    margin:50px;
+    padding: 20px;
+    font-style:normal;
+    font-weight: bold;
+
+}
+a:hover{
+    color:red;
+    background-color:green;
+}
+
+a:active{
+    font-size:2.5em;
+}
+
+
+section{
+    text-indent:5px;
+    margin:10px;
+
+    p{
+        word-spacing: 10px;
+    }
+}
+
+#skills ul{
+    list-style: round;
+    font-style: italic;
+}
+#skills ol{
+    font-style: italic;
+} 
+
+
+#myprojects{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+image{ 
+    width: 2000px;
+    height:auto;
+    border-radius: 15px;
+    border: 3px solid green;
+    display: block;
+    margin:20px auto;
+
+}
+table {
+    border-collapse: collapse;
+    width: 60%;
+    margin: auto;
+}
+
+th {
+    background-color: green ;
+    color: white;
+}
+
+th {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid black;
+}
+
+td{
+    padding: 10px;
+    text-align: center;
+    border: 1px solid black;
+    background-color:lightseagreen;
+}
+
+form {
+    background-color: lightpink;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px dotted black;
+}
+
+
+input{
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid blue;
+}
+input:hover{
+    background-color: lightgreen;
+    border: 1px solid red;
+}
+
+footer{
+    background-color: lightgray;
+    text-align: center;
+    margin: auto;
+    padding: 20px;
+    color:green;
+}
+
